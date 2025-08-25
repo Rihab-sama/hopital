@@ -1,0 +1,157 @@
+/* ===== RESPONSIVE MOBILE COMPLET ===== */
+
+/* Tablette */
+@media (max-width: 992px) {
+    .filter-container {
+        padding: 30px 40px;
+    }
+    
+    .filter-buttons {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .filter-btn {
+        padding: 12px 20px;
+        font-size: 0.95rem;
+    }
+    
+    .services-grid {
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 25px;
+        padding: 40px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .filter-container {
+        padding: 25px 20px;
+    }
+    
+    .filter-buttons {
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+    
+    .filter-btn {
+        width: 100%;
+        max-width: 300px;
+        padding: 15px 20px;
+        font-size: 1rem;
+        text-align: center;
+    }
+    
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 20px;
+    }
+    
+    .service-item {
+        padding: 25px 20px;
+    }
+    
+    .service-item h3 {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+    }
+    
+    .service-item p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    
+    .service-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+}
+
+/* Petit mobile */
+@media (max-width: 576px) {
+    .filter-container {
+        padding: 20px 15px;
+    }
+    
+    .filter-buttons {
+        gap: 10px;
+    }
+    
+    .filter-btn {
+        max-width: 280px;
+        padding: 12px 18px;
+        font-size: 0.95rem;
+    }
+    
+    .services-grid {
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .service-item {
+        padding: 20px 15px;
+    }
+    
+    .service-item h3 {
+        font-size: 1.2rem;
+        margin-bottom: 12px;
+    }
+    
+    .service-item p {
+        font-size: 0.9rem;
+    }
+    
+    .service-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+}
+
+/* Très petit mobile */
+@media (max-width: 480px) {
+    .filter-container {
+        padding: 15px 10px;
+    }
+    
+    .filter-buttons {
+        gap: 8px;
+    }
+    
+    .filter-btn {
+        max-width: 260px;
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+    
+    .services-grid {
+        gap: 12px;
+        padding: 10px;
+    }
+    
+    .service-item {
+        padding: 18px 12px;
+    }
+    
+    .service-item h3 {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+    
+    .service-item p {
+        font-size: 0.85rem;
+    }
+    
+    .service-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+    }
+}
